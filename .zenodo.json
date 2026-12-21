@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20061: Vaccines and Antivirals, Combination Escape Bounds, Broad-Spectrum Coverage, and Stockpile Affordability",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20061: Vaccines and Antivirals: Grand Challenges and Great Opportunities (Andrei, Front. Virology 2021)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "vaccines",
+    "antivirals",
+    "virology",
+    "hlth-20061"
+  ]
+}
